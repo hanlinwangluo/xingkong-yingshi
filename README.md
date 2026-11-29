@@ -2,7 +2,9 @@
 
 一款支持 **安卓手机 / 苹果手机 / TV 端 / PC 端** 的影视应用，安装简单、即装即用，为你带来流畅的观影体验。
 
-> 本仓库用于分发「星空影视」安装包。点击下方下载对应版本即可安装使用。
+> 本仓库用于分发「星空影视 / 星空剧场」安装包。点击下方下载对应版本即可安装使用。
+>
+> 🌐 **星空官方唯一发布页**：https://app.xklive.top
 
 ---
 
@@ -11,9 +13,9 @@
 | 版本 | 适用设备 | 版本号 | 大小 | 下载 |
 | --- | --- | --- | --- | --- |
 | 📱 安卓手机版 | Android 手机 / 平板 | v63.0 | 约 95 MB | [⬇️ 立即下载](https://github.com/hanlinwangluo/xingkong-yingshi/releases/download/v63.0-android/Xingkong-Android-v63.0.apk) |
-| 🍎 苹果手机版 | iPhone / iPad | v65.0 | 约 69 MB | [⬇️ 立即下载](https://github.com/hanlinwangluo/xingkong-yingshi/releases/download/v65.0-ios/Xingkong-iOS-v65.0.ipa) |
-| 📺 TV 版 | 安卓电视 / 电视盒子 | v60.0 | 约 35 MB | [⬇️ 立即下载](https://github.com/hanlinwangluo/xingkong-yingshi/releases/download/v60.0/Xingkong-TV-v60.0.apk) |
-| 💻 PC 版 | Windows 电脑 | v59.0 | 约 27 MB | [⬇️ 立即下载](https://github.com/hanlinwangluo/xingkong-yingshi/releases/download/v59.0/Xingkong-PC-v59.0.exe) |
+| 🍎 苹果手机版 | iPhone / iPad | v66.0 | 约 69 MB | [⬇️ 立即下载](https://github.com/hanlinwangluo/xingkong-yingshi/releases/download/v66.0-ios/Xingkong-iOS-v66.0.ipa) |
+| 📺 星空剧场（TV 版） | 安卓电视 / 电视盒子 | v66.0 | 约 33 MB | [⬇️ 立即下载](https://github.com/hanlinwangluo/xingkong-yingshi/releases/download/v66.0-tv/Xingkong-TV-v66.0.apk) |
+| 💻 PC 版 | Windows 电脑 | v66.0 | 约 26 MB | [⬇️ 立即下载](https://github.com/hanlinwangluo/xingkong-yingshi/releases/download/v66.0-pc/Xingkong-PC-v66.0.exe) |
 
 > 💡 **推荐渠道**：优先下载对应设备的最新版本，已修复历史问题、体验更稳定。
 >
@@ -28,8 +30,9 @@
 - 画中画播放（PIP），边看边聊不耽误
 - 清晰度自由切换，播放流畅稳定
 
-### 📺 TV 版（v57.0）
+### 📺 星空剧场（TV 版）
 - 专为大屏优化，遥控器操作友好
+- 全新独立品牌《星空剧场》，与手机端区分
 - 支持 **直播 + 点播** 双模式
 - 观看历史记录，随时续播
 - 影视分类检索、搜索直达
@@ -44,10 +47,10 @@
 2. 点击安装，若系统提示未知来源，请允许本次安装
 3. 安装完成后打开即可使用
 
-### 安卓电视 / 电视盒子
-1. 下载「TV版」APK 文件（可用 U 盘拷贝，或通过局域网/网盘传输）
+### 安卓电视 / 电视盒子（星空剧场）
+1. 下载「星空剧场」APK 文件（可用 U 盘拷贝，或通过局域网/网盘传输）
 2. 在电视上点击 APK 文件进行安装
-3. 安装完成后从应用列表进入「星空影视」
+3. 安装完成后从应用列表进入「星空剧场」
 
 > 推荐 Android 版本：Android 6.0 及以上（TV 版建议 Android 7.0+）。
 
@@ -58,7 +61,7 @@
 **Q：安装时提示「未知来源」怎么办？**
 A：进入系统设置 → 安全/应用 → 开启「允许安装未知来源应用」，或直接在弹窗中选择「仍要安装」。
 
-**Q：手机版和 TV 版可以同时装吗？**
+**Q：手机版和星空剧场可以同时装吗？**
 A：可以，两者相互独立，分别安装于不同设备即可。
 
 **Q：安装后打开闪退？**
@@ -67,6 +70,19 @@ A：请确认设备 Android 版本满足要求，并检查是否下载了对应�
 ---
 
 ## 📝 更新日志
+
+### v66.0（全端）
+- 新增社区功能
+- 修复视频比播放卡顿问题
+- 修复播放器内反馈按钮点击异常
+- 星空官方唯一发布页：app.xklive.top
+
+### v66.0（星空剧场 TV 版）
+- 新增社区功能
+- 修复视频比播放卡顿问题
+- 修复播放器内反馈按钮点击异常
+- **TV 端全新名字《星空剧场》**，与手机端做区分
+- 星空官方唯一发布页：app.xklive.top
 
 ### v65.0（苹果手机版）
 - 体验优化与稳定性升级
