@@ -12,7 +12,7 @@
 
 | 版本 | 适用设备 | 版本号 | 大小 | 下载 |
 | --- | --- | --- | --- | --- |
-| 📱 安卓手机版 | Android 手机 / 平板 | v63.0 | 约 95 MB | [⬇️ 立即下载](https://github.com/hanlinwangluo/xingkong-yingshi/releases/download/v63.0-android/Xingkong-Android-v63.0.apk) |
+| 📱 安卓手机版 | Android 手机 / 平板 | v66.0 | 约 95 MB | [⬇️ 立即下载](https://github.com/hanlinwangluo/xingkong-yingshi/releases/download/v66.0-android/Xingkong-Android-v66.0.apk) |
 | 🍎 苹果手机版 | iPhone / iPad | v66.0 | 约 69 MB | [⬇️ 立即下载](https://github.com/hanlinwangluo/xingkong-yingshi/releases/download/v66.0-ios/Xingkong-iOS-v66.0.ipa) |
 | 📺 星空剧场（TV 版） | 安卓电视 / 电视盒子 | v66.0 | 约 33 MB | [⬇️ 立即下载](https://github.com/hanlinwangluo/xingkong-yingshi/releases/download/v66.0-tv/Xingkong-TV-v66.0.apk) |
 | 💻 PC 版 | Windows 电脑 | v66.0 | 约 26 MB | [⬇️ 立即下载](https://github.com/hanlinwangluo/xingkong-yingshi/releases/download/v66.0-pc/Xingkong-PC-v66.0.exe) |
@@ -88,7 +88,7 @@ A：请确认设备 Android 版本满足要求，并检查是否下载了对应�
 
 ## 📝 更新日志
 
-### v66.0（苹果手机版 / PC 版）
+### v66.0（安卓手机版 / 苹果手机版 / PC 版）
 - 新增社区功能
 - 修复视频播放卡顿问题
 - 修复播放器内反馈按钮点击异常
